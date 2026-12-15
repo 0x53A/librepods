@@ -1,0 +1,6 @@
+{
+  "device": "AA:BB:CC:DD:EE:FF",
+  "microphone_enabled": true,
+  "recover_after_stop": false,
+  "publish_battery": false
+}

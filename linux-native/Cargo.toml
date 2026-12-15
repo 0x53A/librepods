@@ -1,0 +1,33 @@
+[package]
+name = "linux-native"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+description = "AirPods microphone service with a native PipeWire source and independent clients"
+
+[dependencies]
+anyhow = "1.0.104"
+bluer = { version = "0.17.4", features = ["bluetoothd", "l2cap"] }
+clap = { version = "4.6.7", features = ["derive"] }
+ffmpeg-sys-next = { version = "9.0.1", default-features = false, features = ["avcodec"] }
+futures = "0.3.34"
+iced = { version = "0.14.0", default-features = false, features = ["tiny-skia", "tokio", "x11", "wayland"], optional = true }
+pipewire = { version = "0.10.1", features = ["v0_3_65"] }
+ringbuf = "0.6.0"
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+tokio = { version = "1.54.1", features = ["full"] }
+tracing = "0.1.44"
+tracing-subscriber = "0.3.23"
+zbus = { version = "6.2.1", default-features = false, features = ["object-manager", "proxy", "service", "tokio"] }
+
+[features]
+iced = ["dep:iced"]
+
+[[bin]]
+name = "librepods-ui"
+path = "src/bin/librepods-ui.rs"
+required-features = ["iced"]
+
+[dev-dependencies]
+tokio = { version = "1.54.1", features = ["test-util"] }

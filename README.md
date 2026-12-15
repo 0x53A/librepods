@@ -1,3 +1,7 @@
+> **Experimental Linux implementation** — [linux-native](linux-native/README.md)
+> adds a PipeWire microphone source for simultaneous AirPods capture and stereo
+> playback. See the link for setup, testing and known limitations.
+
 ![LibrePods Banner](/imgs/banner.png)
 
 [![XDA Thread](https://img.shields.io/badge/XDA_Forums-Thread-orange)](https://xdaforums.com/t/app-root-for-now-airpodslikenormal-unlock-apple-exclusive-airpods-features-on-android.4707585/)

@@ -1,0 +1,10 @@
+/target
+
+# The repository-wide bin/ rule also matches Cargo source entry points.
+!/src/bin/
+!/src/bin/*.rs
+
+# Local nix-build outputs and direnv state
+/result
+/result-*
+/.direnv/

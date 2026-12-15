@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=LibrePods
+Comment=AirPods settings and microphone controls
+Exec=librepods-ui
+TryExec=librepods-ui
+Icon=audio-headphones
+Terminal=false
+Categories=AudioVideo;Audio;
+StartupNotify=true

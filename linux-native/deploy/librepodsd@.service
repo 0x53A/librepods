@@ -1,0 +1,19 @@
+[Unit]
+Description=LibrePods microphone for %I
+Documentation=https://github.com/librepods-org/librepods
+After=pipewire.service
+StartLimitIntervalSec=60
+StartLimitBurst=3
+
+[Service]
+Type=dbus
+BusName=org.librepods.Service1
+ExecStart=@out@/bin/librepodsd --device %I
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=30
+NoNewPrivileges=true
+UMask=0077
+
+[Install]
+WantedBy=default.target

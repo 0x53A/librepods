@@ -1,0 +1,18 @@
+[Unit]
+Description=LibrePods AirPods session service
+After=pipewire.service
+StartLimitIntervalSec=60
+StartLimitBurst=3
+
+[Service]
+Type=dbus
+BusName=org.librepods.Service1
+ExecStart=@out@/bin/librepodsd
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=30
+NoNewPrivileges=true
+UMask=0077
+
+[Install]
+WantedBy=default.target
